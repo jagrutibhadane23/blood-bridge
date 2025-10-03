@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Saathi</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .logo-img {
+             height:80px;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+         <a href="index.html" class="logo">
+        <img src="logo.png" alt="Saathi Logo" class="logo-img">
+        </a>
+        <nav class="nav">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="#" class="nav-link">Log In</a>
+            <a href="simple_user_signup.html" class="nav-link nav-button">Sign Up</a>
+            <a href="#" class="nav-link">Profile</a>
+        </nav>
+    </header>
+    <div class="container-form">
+        <form id="login-form">
+            <h2>Log In to Saathi</h2>
+            <div class="input-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            <button type="submit">Log In</button>
+            <p class="login-link">Don't have an account? <a href="simple_user_signup.html">Sign Up</a></p>
+        </form>
+    </div>
+    <script src="login_ajax.js"></script>
+</body>
+</html>
